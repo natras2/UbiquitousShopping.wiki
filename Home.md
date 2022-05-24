@@ -11,7 +11,7 @@ Read the documentation below.
 * [Bounded Context Description](https://github.com/natras2/gianfranco/wiki/BoundedContextDescription)
 * Use Cases
     - [Use cases diagram](https://github.com/natras2/gianfranco/wiki/UseCases/UseCasesDiagram.jpeg)  <span style="background-color:green">`img`</span>  
-    - [Scenarios](https://github.com/natras2/gianfranco/wiki/UseCases/Scenarios)
+    - [Scenarios](Scenarios)
 
 
 ### Software architecture
