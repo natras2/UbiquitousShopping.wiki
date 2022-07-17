@@ -5,7 +5,7 @@ It is the subject which
 
 Synonyms: ***Customer***, ***Buyer***, ***Client***
 
-### **Cashier**
+### **Cashier** 
 
 ### **User registration**
 
@@ -22,3 +22,5 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 ### **End-of-shopping QR code**
 
 ### **Cart status**
+
+### **Merch**
