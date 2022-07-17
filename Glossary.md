@@ -55,7 +55,7 @@ States:
 The scale aimed at weighting the cart at the checkout. It is used to verify the compliance of the virtual cart and the actual purchases.
 
 ### **End-of-shopping QR code**
-The QR code to be shown to the Cashier after putting the *Product* on the *Checkout scale* at the end of *Shopping*.
+The QR code to be shown to the *Cashier* after putting the *Product* on the *Checkout scale* at the end of *Shopping*.
 
 It contains information about the *Cart*.
 
