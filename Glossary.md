@@ -40,9 +40,16 @@ States: ***purchasing***, ***processing payment*** and ***purchase completed***.
 ### **Cart receipt**
 The outcome of the *Shopping* inside the application including the list of products and the weigth of the cart.
 
-### **Market scale**
+### **Shopping scale**
+The scale aimed at weighting *Client containers* and *Products*. It return a *Weighted product QR code*
+
+States:  
+- ***Reserved scale***: The scale is being used by a *Client*.
+- ***Available scale***: The scale is free to be used by another *Client*.
 
 ### **Checkout scale**
+The scale aimed at weighting the cart at the checkout. The 
+
 
 ### **End-of-shopping QR code**
 
