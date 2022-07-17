@@ -1,6 +1,6 @@
-The world is d(o)ying. One of the main problems in our consumes-driven society is the huge amount of plastic wasted everyday. Plastic coming in large part from products packaging. This project aims to support a new way of purchase groceries in a supermarket, removing the packaging from the groceries' supply chain.
+The world is d(o)ying. One of the main problems in our consumes-driven society is the huge amount of plastic wasted everyday. Plastic coming in large part from products packaging. This project aims to support a new way of purchase groceries in a supermarket, removing the packaging in the last stages of the groceries' supply chain.
 
-The application is meant to support a small market reality in which people can access and buy products that have not been packed.
+The application is meant to support a small market reality in which people can buy products without the package used to move them from the providers to the customer.
 
 The system involves two actors:
 * **Customer**: which is going to use the application in order to register the products he's about to buy as a digital ticket.
@@ -9,7 +9,7 @@ The system involves two actors:
 The application should allow the Customers to:
 * Create a new cart in which inserting the products
 * Select the product to weight
-* Read information about the products inserted in the cart, like the due date, all the mandatory information to be inserted according to the law, other than any supply chain traceability information
+* Read information about the products inserted in the cart, like the expiry date, all the mandatory information to be inserted according to the law, other than any supply chain traceability information
 * Scan the result of the weighting process, pursued by a supermarket scale that won't print a bar code on a label, but will show a QR code on the display.
 * Produce a QR code to be shown to the cashier at the end-of-shopping.
 * List the products bought in previous shopping sessions, in order to access the previusly-mentioned information about the bought products.

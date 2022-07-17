@@ -2,15 +2,15 @@ This is the documentation of the Gianfranco's SE project for the course of SE @D
 
 Read the documentation below.
 
-[Abstract](https://github.com/natras2/gianfranco/wiki/Abstract)
+[Abstract](Abstract)
 
 ### Software requirements and ubiquitous language definition
 
-* [Glossary](https://github.com/natras2/gianfranco/wiki/Glossary)
-* [Eventstorming](https://github.com/natras2/gianfranco/wiki/UseCases) `external` 
-* [Bounded Context Description](https://github.com/natras2/gianfranco/wiki/BoundedContextDescription)
+* [Glossary](Glossary)
+* [Eventstorming](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
+* [Bounded Context Description](BoundedContextDescription)
 * Use Cases
-    - [Use cases diagram](https://github.com/natras2/gianfranco/wiki/UseCases/UseCasesDiagram.jpeg)  <span style="background-color:green">`img`</span>  
+    - [Use cases diagram](UseCasesDiagram.jpeg)   
     - [Scenarios](Scenarios)
 
 
