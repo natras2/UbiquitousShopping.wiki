@@ -32,10 +32,11 @@ Container used by the the *User* to stock the *Product*.
 ### **Merch container**
 Container which stocks the *Merch* before the extraction and purchase of the *User*.
 
-### **Cart status**
-State of the cart from the start of the purchase to the payment.
+### **Cart**
+List of *Product*.
 
-States: ***purchasing***, ***processing payment*** and ***purchase completed***.
+### **Cart status**
+Situation of the cart during the *Shopping*.
 
 ### **Cart receipt**
 The outcome of the *Shopping* inside the application including the list of products and the weigth of the cart.
@@ -48,8 +49,7 @@ States:
 - ***Available scale***: The scale is free to be used by another *Client*.
 
 ### **Checkout scale**
-The scale aimed at weighting the cart at the checkout. The 
-
+The scale aimed at weighting the cart at the checkout. It is used to verify the compliance of the virtual cart and the actual purchases.
 
 ### **End-of-shopping QR code**
 
