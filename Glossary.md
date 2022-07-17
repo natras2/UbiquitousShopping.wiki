@@ -11,6 +11,10 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 
 ### **Shopping**
 
+### **Tare**
+
+### **Client container**
+
 ### **Product**
 
 ### **Cart receipt**
