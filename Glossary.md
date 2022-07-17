@@ -1,11 +1,15 @@
 The following glossary would help the reader to understand the terms used in the ubiquitous language specific for this project.
 
 ### **User**
-It is the subject which 
+It is the subject which access the shop to buy the different kind of merch offered.
 
 Synonyms: ***Customer***, ***Buyer***, ***Client***
 
 ### **Cashier** 
+
+### **Merch**
+
+### **Product**
 
 ### **User registration**
 
@@ -15,7 +19,9 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 
 ### **Client container**
 
-### **Product**
+### **Merch container**
+
+### **Cart status**
 
 ### **Cart receipt**
 
@@ -25,6 +31,10 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 
 ### **End-of-shopping QR code**
 
-### **Cart status**
+### **Merch QR code**
 
-### **Merch**
+### **Weighted product QR code**
+
+### **Reserved scale**
+
+### **Reserved scale**
