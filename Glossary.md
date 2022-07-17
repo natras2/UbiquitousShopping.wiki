@@ -5,21 +5,31 @@ It is the subject which access the shop to buy the different kind of merch offer
 
 Synonyms: ***Customer***, ***Buyer***, ***Client***
 
-### **Cashier** 
+### **Cashier**
+It is the subject which verifies the weight of the concrete pruducts and the ones registered in the system; then allows to the User to pay and complete the purchase 
 
 ### **Merch**
+Good stocked inside the *Merch container* that can be bought by the *User*
 
 ### **Product**
+Good moved inside the *Client container*, added to the cart and ready to be purchased.
 
 ### **User registration**
+Enrollment process of the *User* inside the application.
+
+Synonyms: ***User sign up***
 
 ### **Shopping**
+Purchase session of the *User*
 
 ### **Tare**
+Initial weigth used to weigh the *Merch* pulled out 
 
 ### **Client container**
+Container used by the the *User* to stock the *Product*.
 
 ### **Merch container**
+Container which stocks the *Merch* before the extraction and purchase of the *User*.
 
 ### **Cart status**
 
@@ -37,4 +47,4 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 
 ### **Reserved scale**
 
-### **Reserved scale**
+### **Available scale**
