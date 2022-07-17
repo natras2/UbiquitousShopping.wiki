@@ -20,10 +20,11 @@ Enrollment process of the *User* inside the application.
 Synonyms: ***User sign up***
 
 ### **Shopping**
-Purchase session of the *User*
+Purchase session of the *User* on the application.
 
 ### **Tare**
-Initial weigth used to weigh the *Merch* pulled out 
+Initial weigth used to weigh the *Merch* pulled out.
+<br>It represents the weigth of the *Client container*.
 
 ### **Client container**
 Container used by the the *User* to stock the *Product*.
@@ -32,8 +33,12 @@ Container used by the the *User* to stock the *Product*.
 Container which stocks the *Merch* before the extraction and purchase of the *User*.
 
 ### **Cart status**
+State of the cart from the start of the purchase to the payment.
+
+States: ***purchasing***, ***processing payment*** and ***purchase completed***.
 
 ### **Cart receipt**
+The outcome of the *Shopping* inside the application including the list of products and the weigth of the cart.
 
 ### **Market scale**
 
@@ -44,7 +49,3 @@ Container which stocks the *Merch* before the extraction and purchase of the *Us
 ### **Merch QR code**
 
 ### **Weighted product QR code**
-
-### **Reserved scale**
-
-### **Available scale**
