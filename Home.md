@@ -1,4 +1,4 @@
-This is the documentation of the Gianfranco's SE project for the course of SE @DTM - University of Bologna.
+This is the documentation of our SE project for the course of SE @DTM - University of Bologna.
 
 Read the documentation below.
 
