@@ -1,4 +1,4 @@
-The world is d(o)ying. One of the main problems in our consumes-driven society is the huge amount of plastic wasted everyday. Plastic coming in large part from products packaging. This project aims to support a new way of purchase groceries in a supermarket, removing the packaging in the last stages of the groceries' supply chain.
+The world is dying. One of the main problems in our consumes-driven society is the huge amount of plastic wasted everyday. Plastic coming in large part from products packaging. This project aims to support a new way of purchase groceries in a supermarket, removing the packaging in the last stages of the groceries' supply chain.
 
 The application is meant to support a small market reality in which people can buy products without the package used to move them from the providers to the customer.
 
