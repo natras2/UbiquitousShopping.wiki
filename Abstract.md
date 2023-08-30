@@ -40,3 +40,8 @@ On the other end, the system should allow the Cashier to:
 * Scan the "end-of-shopping QR code" produced by the Customer.
 * ~~verify the total weight and the list of the products bought by the Customer.~~
 * Allow the Costumer to proceed to pay.
+
+
+Parti che si possono inserire
+- Problema che si va a risolvere: la modalità di acquisto in Negozio leggero è macchinosa e soprattutto vincolata all'attività degli operatori al suo interno.
+Il nostro progetto mira a rendere i clienti indipendenti e operare autonomamente per effettuare gli acquisti, nonchè permette di tracciare gli acquisti fatti da ciasun cliente e tutti i consumi in modo tale da effettuare ordini di prodotti più coerenti ai consumi previsti e pianificare scontistiche personalizzate.
