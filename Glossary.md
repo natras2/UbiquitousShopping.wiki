@@ -102,4 +102,8 @@ The QR code or NFC tag that is scanned by *User* to start the extraction.
 ### **Past shopping**
 *Products* of the previous *Shopping* sessions.
 
+### **Turnstile**
+Gate where each *Client* will pass to go out by showing the barcode of the receipt or the *Payed cart barcode*.
 
+### **Payed cart barcode**
+QR code generated after the electronic payment process (done independetly by the client) that the *User* will use to exit from the *Turnstile*.
