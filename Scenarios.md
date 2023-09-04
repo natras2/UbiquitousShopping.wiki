@@ -11,23 +11,23 @@ Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=7838679
 ### Purchases history
 
 
-## Merch scan
+### Merch scan
 
 
-## Authentication
+### Authentication
 
 
-## Cart management
+### Cart management
 
 
-## Cart generation
+### Cart generation
 
 
-## Product addition
+### Product addition
 
 
-## Checkout and payment
+### Checkout and payment
 
 
-## Dispencer provision
+### Dispencer provision
 
