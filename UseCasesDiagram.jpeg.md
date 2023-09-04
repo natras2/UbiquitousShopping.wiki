@@ -1,0 +1,1 @@
+![](https://github.com/natras2/UbiquitousShopping/blob/main/wiki-content-files/UseCaseDiagram.png)
