@@ -6,10 +6,25 @@ Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=7838679
 |---|---|
 |Description| |
 |Actors| |
+|Associations| |
+|Pre-conditions| |
+|Post-conditions| |
+|Main scenario| |
+|Alternative scenarios| |
 |||
 
 ### Purchases history
 
+|||
+|---|---|
+|Description| |
+|Actors| |
+|Associations| |
+|Pre-conditions| |
+|Post-conditions| |
+|Main scenario| |
+|Alternative scenarios| |
+|||
 
 ### Merch scan
 
