@@ -1,6 +1,6 @@
 Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534)
 
-## Profile management
+### Profile management
 
 |||
 |---|---|
@@ -8,7 +8,7 @@ Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=7838679
 |Actors| |
 |||
 
-## Purchases history
+### Purchases history
 
 
 ## Merch scan
