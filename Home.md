@@ -10,7 +10,7 @@ Read the documentation below.
 * [Eventstorming](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
 * [Context Map](https://miro.com/app/board/uXjVPI4FM0c=/?share_link_id=942202296754) `external` 
 * Use Cases
-    - [Use cases diagram](UseCasesDiagram.jpeg)   
+    - [Use cases diagram](Use Cases Diagram)   
     - [Scenarios](Scenarios)
 
 
