@@ -8,6 +8,8 @@ Synonyms: ***Customer***, ***Buyer***, ***Client***
 ### **Cashier**
 It is the subject which verifies the weight of the concrete pruducts and the ones registered in the system; then allows to the User to pay and complete the purchase 
 
+Synonyms: ***Sales assistant***, ***Operator***
+
 ### **Merch**
 Good stocked inside the *Merch container* that can be bought by the *User*
 
