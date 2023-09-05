@@ -95,3 +95,6 @@ Gate where each *Client* will pass to go out by showing the barcode of the recei
 
 ### **Payed cart barcode**
 Barcode generated after the electronic payment process (done independetly by the client) that the *User* will use to exit from the *Turnstile*.
+
+### **Product addition method**
+The way used by the *Client* to scan the *Product tag*.
