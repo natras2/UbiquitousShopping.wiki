@@ -9,7 +9,7 @@ Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=7838679
 |Associations| |
 |Pre-conditions| |
 |Post-conditions| |
-|Main scenario| <!-- include(Glossary) --> |
+|Main scenario| <!-- include(glossary.md) --> |
 |Alternative scenarios| |
 |||
 
