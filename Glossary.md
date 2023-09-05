@@ -98,3 +98,6 @@ Barcode generated after the electronic payment process (done independetly by the
 
 ### **Product addition method**
 The way used by the *Client* to scan the *Product tag*.
+
+### **Plus button**
+The button to press for adding a new *Product* to the *Cart*.
