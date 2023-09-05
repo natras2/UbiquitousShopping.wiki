@@ -18,6 +18,9 @@ Amount of *Merch* moved inside the *Client container* and added to the *Cart*.
 
 Synonyms: ***Cart item***, ***Weighted merch***
 
+### **Digital Lable**
+The set of informations referring to a specific merch
+
 ### **User registration**
 Enrollment process of the *User* inside the application.
 
