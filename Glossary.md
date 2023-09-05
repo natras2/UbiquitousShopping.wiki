@@ -43,8 +43,9 @@ Synonyms: ***Dispenser***
 ### **Cart**
 List of *Product* that *User* is buying.
 
-### **Cart status**
-Situation of the cart during the *Shopping*.
+Status of *Cart*:  
+- ***Open cart***: The cart can be modified by adding a product inside since it is currently being used by a *Client* to make *Shopping*.
+- ***Closed cart***: The cart cannot be modified since the *Shopping* is ended.
 
 ### **Cart receipt**
 The outcome of the *Shopping* inside the application including the list of *Products* bought.
@@ -52,7 +53,7 @@ The outcome of the *Shopping* inside the application including the list of *Prod
 ### **Merch container status**
 The status that *Merch container* can assume.
 
-States of *Merch container*:  
+Status of *Merch container*:  
 - ***Reserved Container***: The container is being used by a *Client*.
 - ***Available Container***: The container is free to be used by another *Client*.
 
@@ -74,8 +75,14 @@ The QR code that the *Client* can scan to explore the sales and information abou
 
 It contains information as number of operators, quantity of plastic and CO2 saved in the week (eg.), ... .
 
-### **Merch weight sensor**
+### **Weight sensor**
 The weight sensor used to measure the difference between the initial weight of the *Dispenser* and the final weight after the extraction (initial weight - product extracted).
+
+### **Merch weight**
+The weight of the *Merch*.
+
+### **Product weight**
+The weight of the *Product*.
 
 ### **Product tag**
 The QR code or NFC tag that is scanned by *User* to start the extraction.
