@@ -89,16 +89,13 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 |Associations| Authentication, Cart management |
 |Pre-conditions| The _Client_ must be logged in, they must have created a new _Open cart_ and must have chosen a product addition method |
 |Post-conditions| The _Product_ is in the _Cart_, the _Merch weight_ of the _Dispenser_ is updated |
-|Main scenario| 1. The client clicks on the plus "+" button in the cart management view <br/>2. The client scans the QR code near to the dispenser  <br/>3. The user application stores the current _Merch weight_, stated by the Weight sensor on the  <br/>4. The client extracts the product from the dispenser <br/>5. The client clicks on a button to check-out from the dispenser <br/>6. The system stores the new _Merch weight_, stated by the Weight sensor and measures the difference with the initial Merch weight <br/>7. The system calculates the price of the product |
+|Main scenario| 1. The client clicks on the plus "+" button in the cart management view <br/>2. The client scans the QR code near to the dispenser  <br/>3. The application stores the current _Merch weight_, stated by the Weight sensor on the target _Dispenser_ <br/>4. The client extracts the product from the _Dispenser_ <br/>5. The client clicks on a button to check-out from the dispenser <br/>6. The system stores the new _Merch weight_, stated by the Weight sensor and measures the difference with the initial _Merch weight_: it gets the _Product weight_ <br/>7. The application calculates the price of the product |
 |Alternative scenarios| 2a. The client uses NFC as addition method, the NFC reader has been enabled <br/>``The client leans their phone on the NFC tag`` | 
 |Assumption|The user won't change the method of addition (through QR scan or NFC) many times during a single shopping session |
 |||
 
-Note: 
-- il sistema centrale gestisce interamente l'applicazione, a partire dalla prima connessione al sensore di peso, fino al calcolo del peso. I sensori infatti non sono collegai con l'applicativo utenta ma solo ed esclusivamente con il sistema centrale. Nel momento che l'utente usa il Product tag per collegarsi, il sistema legge il peso attuale del sensore. Nel momento in cui l'estrazione è terminata viene letto nuovamente il valore del sensore di peso, che verrà salvato dal sistema e utilizzato per calcolare la differenza col peso iniziale, moltiplicandola per il peso al grammo: questo restituirà il prezzo che verrà pushato al cliente.
-- mantenere l'applicativo su sistema è utile in caso di:
-   - crash dell'applicativo utente. Se l'operatore può accedere a tutti gli Open cart in negozio, allora, ipotizzando una finestra di tempo per il recovery, il carrello può essere recuperato.
-   - gestone e analisi dei dati sui carrelli degli utenti (e.g. preferenze d'acquisto).
+Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the extraction is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
+
 - mantenere il peso attuale del merch serve per l'approvvigionamento. Il sistema può mantenere, per ciascun prodotto il prezzo al grammo e una threshold che, se superata, invia un alert all'applicativo dei sales assistant per la provision.
 
 ### Checkout and payment
