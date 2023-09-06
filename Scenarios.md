@@ -96,8 +96,6 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 
 Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the extraction is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
 
-- mantenere il peso attuale del merch serve per l'approvvigionamento. Il sistema può mantenere, per ciascun prodotto il prezzo al grammo e una threshold che, se superata, invia un alert all'applicativo dei sales assistant per la provision.
-
 ### Checkout and payment
 
 |||
