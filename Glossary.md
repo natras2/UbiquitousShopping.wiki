@@ -11,7 +11,9 @@ It is the subject which verifies the weight of the concrete pruducts and the one
 Synonyms: ***Sales assistant***, ***Operator***
 
 ### **Merch**
-Good stocked inside the *Merch container* that can be bought by the *User*
+Good stocked inside the *Merch container* that can be bought by the *User*.
+
+For each merch we could store a *Price per gram* and a *Merch weight threshold*, that, once trailed, the system send an alert to the *Sales assistants* for provisioning.
 
 ### **Product**
 Amount of *Merch* moved inside the *Client container* and added to the *Cart*.
@@ -89,6 +91,8 @@ The QR code or NFC tag that is scanned by *User* to start the extraction.
 
 ### **Past shopping**
 *Carts* of the previous *Shopping* sessions.
+
+Synonyms: ***Past purchases***
 
 ### **Turnstile**
 Gate where each *Client* will pass to go out by showing the barcode of the receipt or the *Payed cart barcode*.
