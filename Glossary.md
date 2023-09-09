@@ -106,8 +106,11 @@ Barcode generated after the electronic payment process (done independetly by the
 ### **Product addition method**
 The way used by the *Client* to scan the *Product tag*.
 
-### **Plus button**
+### **Plus "+" button**
 The button to press for adding a new *Product* to the *Cart*.
 
 ### **Merch weight threshold**
 The weight threshold of a *Merch* in a *Dispencer*, under which value the *Sales assistant* gets alerted for provision
+
+### **Total price**
+The sum of the prices of the *Products* in the *Cart* during a *Shopping* session
