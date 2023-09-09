@@ -1,5 +1,18 @@
 Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534)
 
+### Client registration
+
+|||
+|---|---|
+|Description| THe process of registration of the Client to the system, allowing them to manage new carts |
+|Actors| Client, Sales assistant |
+|Associations| |
+|Pre-conditions| |
+|Post-conditions| |
+|Main scenario| |
+|Alternative scenarios| |
+|||
+
 ### Authentication
 
 |||
