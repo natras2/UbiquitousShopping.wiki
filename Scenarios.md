@@ -35,8 +35,8 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 |Associations| Authentication |
 |Pre-conditions| The Client must be logged in |
 |Post-conditions| |
-|Main scenario| 1. The client clicks on the "Past purchases" button <br>2. The "Past purchase" page is shown <br>3. They scroll the list of past purchases, ordered by date <br>4. They click on a cart <br>5. They check for the products they bought <br>6. They click on a product to check for the associated information and Digital Lable |
-|Alternative scenarios| A. The client has never made any purchase at a store:<br>``2. The "Past page" will be shown with an error message`` |
+|Main scenario| 1. The Client clicks on the "Past purchases" button <br>2. The "Past purchase" page is shown <br>3. They scroll the list of past purchases, ordered by date <br>4. They click on a cart <br>5. They check for the products they bought <br>6. They click on a product to check for the associated information and Digital Lable |
+|Alternative scenarios| A. The Client has never made any purchase at a store:<br>``2. The "Past page" will be shown with an error message`` |
 |||
 
 ### Merch scan
@@ -48,8 +48,8 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 |Associations| Authentication, Product addition|
 |Pre-conditions| The Client must be logged in.|
 |Post-conditions| |
-|Main scenario| 1. The client has an _Open cart_ and clicks on the plus "+" button in the cart management view.<br>2. The Client scans the QR code near to the _Dispenser_.<br>3. The "Merch page" is shown.<br>4. The Client explore all the available information in the _Digital label_.<br>5. The Client press the button to start the _extraction_.|
-|Alternative scenarios| A. The Client has not an _Open cart_ <br> ``1. The Client clicks on the button to explore the Digital label of a Merch on the "Home page"``<br>``5. The Client press the button to generate a Cart and start the Extraction.``<br>B. The client uses NFC as addition method, the NFC reader has been enabled. <br>``2. The Client leans their phone on the NFC tag near to the Dispenser``|
+|Main scenario| 1. The Client has an _Open cart_ and clicks on the plus "+" button in the cart management view.<br>2. The Client scans the QR code near to the _Dispenser_.<br>3. The "Merch page" is shown.<br>4. The Client explore all the available information in the _Digital label_.<br>5. The Client press the button to start the _extraction_.|
+|Alternative scenarios| A. The Client has not an _Open cart_ <br> ``1. The Client clicks on the button to explore the Digital label of a Merch on the "Home page"``<br>``5. The Client press the button to generate a Cart and start the Extraction.``<br>B. The Client uses NFC as addition method, the NFC reader has been enabled. <br>``2. The Client leans their phone on the NFC tag near to the Dispenser``|
 |||
 
 ### Profile management
@@ -82,12 +82,12 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 
 |||
 |---|---|
-|Description| |
-|Actors| |
-|Associations| |
-|Pre-conditions| |
-|Post-conditions| |
-|Main scenario| |
+|Description| The process pursued by the Client to create a new _Cart_ |
+|Actors| Client |
+|Associations| Authentication, Cart management |
+|Pre-conditions| The Client must be logged in |
+|Post-conditions| - An _Open cart_ is generated<br> - A _Shopping_ session gets started  |
+|Main scenario| 1.  |
 |Alternative scenarios| |
 |||
 
@@ -102,7 +102,7 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 |Associations| Authentication, Cart management |
 |Pre-conditions| - The Client must be logged in<br>- The Client must have created a new _Open cart_<br>- The Client must have chosen a product addition method |
 |Post-conditions| - The _Product_ is in the _Cart_<br>- The _Merch weight_ of the _Dispenser_ is updated |
-|Main scenario| 1. The Client does the Merch scan <br> 2. The application stores the current _Merch weight_, stated by the Weight sensor on the target _Dispenser_ <br/>3. The client extracts the product from the _Dispenser_ <br/>4. The client clicks on a button to check-out from the dispenser <br/>5. The system stores the new _Merch weight_, stated by the Weight sensor and measures the difference with the initial _Merch weight_: it gets the _Product weight_ <br/>6. The application calculates the price of the product |
+|Main scenario| 1. The Client does the Merch scan <br> 2. The application stores the current _Merch weight_, stated by the Weight sensor on the target _Dispenser_ <br/>3. The Client extracts the product from the _Dispenser_ <br/>4. The Client clicks on a button to check-out from the dispenser <br/>5. The system stores the new _Merch weight_, stated by the Weight sensor and measures the difference with the initial _Merch weight_: it gets the _Product weight_ <br/>6. The application calculates the price of the product |
 |Alternative scenarios| <br>A. The _Merch weight_ read by the Weight sensor is sensibly different by the last _Merch weight_ stored on the system <br/>``2. The system returns an error message and an alert is sent to the Sales assistant`` | 
 |Assumption|The user won't change the method of addition (through QR scan or NFC) many times during a single shopping session |
 |||
@@ -131,6 +131,6 @@ Note: It is the backend server that stores and manages the data referring the ca
 |Associations| Authentication |
 |Pre-conditions| The Sales assistant must be logged in |
 |Post-conditions| - The _Dispenser_ is filled<br>- The _Merch weight_ of the targeted _Dispencer_ must be over the _Merch weight threshold_ |
-|Main scenario| 1. The SA clicks on the "Store management" button <br>2. The SA clicks on the "Scan" button <br>3. The SA leans their phone on the NFC reader <br>4. The application stores the current _Merch weight_, stated by the Weight sensor on the target _Dispenser_ <br/>5. The client extracts the product from the _Dispenser_ <br>6. The SA refills the _Dispencer_ <br>7. The SA clicks on a button to check-out from the dispenser <br/>8. The system stores the new _Merch weight_, stated by the Weight sensor |
+|Main scenario| 1. The SA clicks on the "Store management" button <br>2. The SA clicks on the "Scan" button <br>3. The SA leans their phone on the NFC reader <br>4. The application stores the current _Merch weight_, stated by the Weight sensor on the target _Dispenser_ <br/>5. The Client extracts the product from the _Dispenser_ <br>6. The SA refills the _Dispencer_ <br>7. The SA clicks on a button to check-out from the dispenser <br/>8. The system stores the new _Merch weight_, stated by the Weight sensor |
 |Alternative scenarios| |
 |||
