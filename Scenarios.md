@@ -43,13 +43,13 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 
 |||
 |---|---|
-|Description| |
-|Actors| |
-|Associations| |
-|Pre-conditions| |
+|Description| The process done by the Client to access to the _Digital Label_ of a _Merch_ and eventually proceed to the extraction.|
+|Actors| Client|
+|Associations| Authentication, Product addition|
+|Pre-conditions| The Client must be logged in.|
 |Post-conditions| |
-|Main scenario| |
-|Alternative scenarios| |
+|Main scenario| 1. The client has an _Open cart_ and clicks on the plus "+" button in the cart management view.<br>2. The Client scans the QR code near to the _Dispenser_.<br>3. The "Merch page" is shown.<br>4. The Client explore all the available information in the _Digital label_.<br>5. The Client press the button to start the _extraction_.|
+|Alternative scenarios| A. The Client has not an _Open cart_ <br> ``1. The Client clicks on the button to explore the _Digital label_ of a _Merch_ on the "Home page"``<br>``5. The Client press the button to generate a _Cart_ and start the _Extraction_.``<br>B. The client uses NFC as addition method, the NFC reader has been enabled. <br>``2. The Client leans their phone on the NFC tag near to the _Dispenser_``|
 |||
 
 ### Profile management
