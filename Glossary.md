@@ -20,8 +20,8 @@ Amount of *Merch* moved inside the *Client container* and added to the *Cart*.
 
 Synonyms: ***Cart item***, ***Weighted merch***
 
-### **Digital Lable**
-The set of informations referring to a specific merch
+### **Digital Label**
+The set of informations referring to a specific merch and its supply chain (e.g. origin, producers, intermediaries, guarantees provided) 
 
 ### **User registration**
 Enrollment process of the *User* inside the application.
@@ -41,6 +41,9 @@ Container used by the the *User* to stock the *Product*.
 Container which stocks the *Merch* before the extraction and purchase of the *User*.
 
 Synonyms: ***Dispenser***
+
+### **Extraction**
+The process of handling a *Merch* from the *Merch container* to the *Client container*.
 
 ### **Cart**
 List of *Product* that *User* is buying.
