@@ -1,4 +1,4 @@
-Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534)
+Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534)
 
 ### Authentication
 
