@@ -23,7 +23,7 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 |Pre-conditions| The Client or the Sales assistant must have been registered to the system |
 |Post-conditions| The Client or the Sales assistant is logged in |
 |Main scenario| 1. The application shows the login screen for the Client or Sales assistant <br>2. The Client or Sales assistant enters their e-mail address and password <br>3. The Client or Sales assistant presses the button to log in <br>4. The system verifies the credentials and they are found to be correct <br>5. The Client or Sales assistant is shown a screen that allows them to perform the operations within their competence. |
-|Alternative scenarios| 4a. The credentials are invalid <br>``A warning is shown to the Client or Sales assistant`` <br>4b. The Client is not registered <br>``An informational alert is shown and the Client is redirected to the signup page`` |
+|Alternative scenarios| A. The credentials are invalid <br>``4. A warning is shown to the Client or Sales assistant`` <br>B. The Client is not registered <br>``4. An informational alert is shown and the Client is redirected to the signup page`` |
 |||
 
 ### Purchase history browsing
@@ -36,7 +36,7 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 |Pre-conditions| The _Client_ must be logged in |
 |Post-conditions| None |
 |Main scenario| 1. The client clicks on the "Past purchases" button <br>2. The "Past purchase" page is shown <br>3. They scroll the list of past purchases, ordered by date <br>4. They click on a cart <br>5. They check for the products they bought <br>6. They click on a product to check for the associated information and Digital Lable |
-|Alternative scenarios| 2a. The client has never made any purchase at a store:<br>``The "Past page" will be shown with an error message`` |
+|Alternative scenarios| A. The client has never made any purchase at a store:<br>``2. The "Past page" will be shown with an error message`` |
 |||
 
 ### Merch scan
@@ -107,7 +107,7 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 |Assumption|The user won't change the method of addition (through QR scan or NFC) many times during a single shopping session |
 |||
 
-Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the extraction is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
+Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the _Extraction_ is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
 
 ### Checkout and payment
 
@@ -119,7 +119,7 @@ Note: It is the backend server that stores and manages the data referring the ca
 |Pre-conditions| - The _Client_ must be logged in<br>- The _Client_ must have created an _Open cart_ |
 |Post-conditions| - The _Client_ has payed for their _Products_<br>- The status of the _Cart_ changes from _Open cart_ to _Closed cart_ |
 |Main scenario| 1. The _Client_ clicks on the "End-of-shopping" button <br>2. A review of the _Cart_ is shown for confirmation <br>3. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>4. An _End-of-shopping QR code_ gets generated and shown <br>5. The _Client_ shows the _End-of-shopping QR code_ to the _Sales assistant_ <br>6. The _Sales assistant_ scans the _End-of-shopping QR code_ <br>7. The _Sales assistant_ enables the _Client_ for payment <br>8. The _Client_ pays for the _Products_ in the _Cart_ |
-|Alternative scenarios| 2a. The _Cart_ is empty<br>``The cart gets nulled and the client gets redirected to the user application homepage``<br>3a. The _Cart_ doesn't get confirmed<br>``The client gets redirected to the cart management view`` |
+|Alternative scenarios| A. The _Cart_ is empty<br>``2. The cart gets nulled and the client gets redirected to the user application homepage``<br>A. The _Cart_ doesn't get confirmed<br>``The client gets redirected to the cart management view`` |
 |||
 
 ### Dispenser provision
