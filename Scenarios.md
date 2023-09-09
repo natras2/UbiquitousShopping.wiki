@@ -4,13 +4,13 @@ Link Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=7838679
 
 |||
 |---|---|
-|Description| |
-|Actors| |
-|Associations| |
-|Pre-conditions| |
-|Post-conditions| |
-|Main scenario| |
-|Alternative scenarios| |
+|Description| The process by which a Customer or a Sales assistant confirms their identity to the Portal and is authorized to perform operations on the system |
+|Actors| Client, Sales assistant |
+|Associations| Purchase history browsing, Merch scan, Profile management, Cart management, Cart generation, Product addition, Checkout & payment, Dispenser provision |
+|Pre-conditions| The Client or the Sales assistant must have been registered to the system |
+|Post-conditions| The Client or the Sales assistant is logged in |
+|Main scenario| 1. The application shows the login screen for the Client or Sales assistant <br>2. The Client or Sales assistant enters their e-mail address and password <br>3. The Client or Sales assistant presses the button to log in <br>4. The system verifies the credentials and they are found to be correct <br>5. The Client or Sales assistant is shown a screen that allows them to perform the operations within their competence. |
+|Alternative scenarios| 4a. The credentials are invalid <br>``A warning is shown to the Client or Sales assistant`` <br>4b. The Client is not registered <br>``An informational alert is shown and the Client is redirected to the signup page`` |
 |||
 
 ### Purchase history browsing
