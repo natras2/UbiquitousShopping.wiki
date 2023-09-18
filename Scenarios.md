@@ -74,7 +74,7 @@ Miro: [Miro](https://miro.com/app/board/uXjVOlex750=/?share_link_id=783867920534
 |Associations| Authentication, Cart management, Checkout & payment |
 |Pre-conditions| The Client is logged in |
 |Post-conditions| |
-|Main scenario| 1. The Client performs Product addition to the cart through the plus "+" button<br>2. The Client scrolls over added product, access _Products_' _Digital Label_, check for _Product weight_ and prices and _Total price_<br>3. The Client performs Checkout & payment through the "End of shopping" button |
+|Main scenario| 1. The Client performs Product addition to the cart through the plus "+" button<br>2. The Client scrolls over added product, access _Products_' _Digital Label_, check for _Product weight_ and prices, explore _Applicable offers_ and check the current _Total price_<br>3. The Client performs Checkout & payment through the "End of shopping" button |
 |Alternative scenarios| |
 |||
 
@@ -118,7 +118,7 @@ Note: It is the backend server that stores and manages the data referring the ca
 |Associations| Authentication, Cart management |
 |Pre-conditions| - The Client must be logged in<br>- The Client must have created an _Open cart_ |
 |Post-conditions| - The Client has payed for their _Products_<br>- The status of the _Cart_ changes from _Open cart_ to _Closed cart_ |
-|Main scenario| 1. The Client clicks on the "End-of-shopping" button <br>2. A review of the _Cart_ is shown for confirmation <br>3. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>4. An _End-of-shopping QR code_ gets generated and shown <br>5. The Client shows the _End-of-shopping QR code_ to the Sales assistant <br>6. The Sales assistant scans the _End-of-shopping QR code_ <br>7. The Sales assistant enables the Client for payment <br>8. The Client pays for the _Products_ in the _Cart_ |
+|Main scenario| 1. The Client clicks on the "End-of-shopping" button <br>2. The system calculates and apply discounts and offers<br>3. A review of the _Cart_ (_Product_ + prices) is shown for confirmation <br>4. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>5. An _End-of-shopping QR code_ gets generated and shown <br>6. The Client shows the _End-of-shopping QR code_ to the Sales assistant <br>7. The Sales assistant scans the _End-of-shopping QR code_ <br>8. The Sales assistant enables the Client for payment <br>9. The Client pays for the _Products_ in the _Cart_ |
 |Alternative scenarios| A. The _Cart_ is empty<br>``2. The cart gets nulled and the Client gets redirected to the user application "Home Page"``<br>B. The _Cart_ doesn't get confirmed by the Client<br>``3. The Client gets redirected to the cart management view`` |
 |||
 

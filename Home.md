@@ -7,7 +7,7 @@ Read the documentation below.
 ### Software requirements and ubiquitous language definition
 
 * [Glossary](Glossary)
-* [Eventstorming](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
+* [Eventstorming + Business domains and subdomains](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
 * [Context Map](https://miro.com/app/board/uXjVPI4FM0c=/?share_link_id=942202296754) `external` 
 * Use Cases
     - [Use cases diagram](Use-Cases-Diagram)   
@@ -20,3 +20,4 @@ A backend server manages the application entirely. In fact, keeping the applicat
 Moreover, it becomes necessary to manage and analyse user cart data (e.g., inference of clients' shopping preferences).
 
 * [Backend Microservices](https://github.com/natras2/gianfranco/wiki/Abstract)
+* [Micro-services board](https://miro.com/app/board/uXjVMmCM5aA=/?share_link_id=185307528414)
