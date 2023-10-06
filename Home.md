@@ -12,7 +12,7 @@ Read the documentation below.
 * Use Cases
     - [Use cases diagram](Use-Cases-Diagram)   
     - [Scenarios](Scenarios)
-
+* [Bounded contexts description](bounded-context-description)
 
 ### Software architecture
 
