@@ -1,4 +1,4 @@
-This file describes in detail the bounded contexts identified from the event storming
+This file is meant to describe in detail the bounded contexts identified during the Eventstorming session.
 
 **1. Shopping set-up**
 
