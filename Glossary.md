@@ -1,14 +1,14 @@
 The following glossary would help the reader to understand the terms used in the ubiquitous language specific for this project.
 
-### **User**
+### **Customer**
 It is the subject which access the shop to buy the different kind of merch offered.
 
-Synonyms: ***Customer***, ***Buyer***, ***Client***
+Synonyms: ***User***, ***Buyer***, ***Client***
 
-### **Cashier**
+### **Sales assistant**
 It is the subject which verifies the weight of the concrete pruducts and the ones registered in the system; then allows to the User to pay and complete the purchase 
 
-Synonyms: ***Sales assistant***, ***Operator***
+Synonyms: ***Cashier***, ***Operator***
 
 ### **Merch**
 Good stocked inside the *Merch container* that can be bought by the *User*.
@@ -96,12 +96,6 @@ The QR code or NFC tag that is scanned by *User* to start the extraction.
 *Carts* of the previous *Shopping* sessions.
 
 Synonyms: ***Past purchases***
-
-### **Turnstile**
-Gate where each *Client* will pass to go out by showing the barcode of the receipt or the *Payed cart barcode*.
-
-### **Payed cart barcode**
-Barcode generated after the electronic payment process (done independetly by the client) that the *User* will use to exit from the *Turnstile*.
 
 ### **Product addition method**
 The way used by the *Client* to scan the *Product tag*.
