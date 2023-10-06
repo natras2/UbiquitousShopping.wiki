@@ -1,4 +1,3 @@
-# Abstract
 One of the main problems in our consumer-driven society is the huge amount of plastic wasted every day, plastic coming in large part from product packaging. Albeit their operations have the largest impact in these terms, GDOs are failing at providing valuable solutions to this problem so, in recent years, new business models have been diffusing to address it. An example of this is provided by [Negozio Leggero](https://www.negozioleggero.it/), a retail chain counting more than 20 shops throughout Italy and Switzerland, whose value proposition is to remove packages in the last stages of the groceries' supply chain.
 
 This project aims to support this new way of purchasing groceries, addressing one of the most impacting aspects of this approach: as the customers must be served, their shopping experience is strictly linked to the operations of the sales assistants.
