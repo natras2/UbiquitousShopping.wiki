@@ -23,4 +23,4 @@ A backend server manages the application entirely. In fact, keeping the applicat
 Moreover, it becomes necessary to manage and analyse user cart data (e.g., inference of clients' shopping preferences).
 
 * [Micro-services board](https://miro.com/app/board/uXjVMmCM5aA=/?share_link_id=185307528414) `external`
-* [Microservices description](https://github.com/natras2/gianfranco/wiki/Abstract)
+* [Microservices description](Microservices-description)
