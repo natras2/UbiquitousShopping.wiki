@@ -7,7 +7,8 @@ Read the documentation below.
 ### Software requirements and ubiquitous language definition
 
 * [Glossary](Glossary)
-* [Eventstorming + Business domains and subdomains](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
+* [Eventstorming](https://miro.com/app/board/uXjVOyEJ3Tk=/?share_link_id=138010550818) `external` 
+* [Business domain and subdomains](Domain-and-subdomains)
 * Use Cases
     - [Use cases diagram](Use-Cases-Diagram)   
     - [Scenarios](Scenarios)
