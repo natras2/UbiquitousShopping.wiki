@@ -1,0 +1,3 @@
+Given the outcomes of the Microservices board, we've defined the following microservices:
+- Authentication
+...
