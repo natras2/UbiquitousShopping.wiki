@@ -16,7 +16,7 @@ Read the documentation below.
 ### Context Map and Bounded contexts definition
 
 * [Context Map](https://miro.com/app/board/uXjVPI4FM0c=/?share_link_id=942202296754) `external` 
-* [Bounded contexts description](bounded-context-description)
+* [Bounded contexts description](bounded-contexts-description)
 
 ### Software architecture
 
