@@ -2,7 +2,7 @@ The domain of our project is **Retail**
 
 We've identified 5 subdomains, caterigorized accordingly to the following diagram.
 
-![DiagramSubdomains](https://github.com/natras2/UbiquitousShopping/blob/main/documentation/1.SoftwareRequirements/Diagram_subdomains.JPG)
+<img src="https://github.com/natras2/UbiquitousShopping/blob/main/documentation/1.SoftwareRequirements/Diagram_subdomains.JPG" alt="DiagramSubdomains" width="300px">
 
 In detail, we classified our subdomains as follows:
 
