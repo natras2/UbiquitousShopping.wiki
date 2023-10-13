@@ -10,28 +10,28 @@ In detail, we classified our subdomains as follows:
     
     Core subdomain.
 
-    <!-- Descrizione breve -->
+    This is the subdomain regarding the operations of *Sales assistant* in *Store*, that are monitoring of *Open carts* and re-fill of *Dispencer*.
 
 - **Shopping management**
     
     Core subdomain.
 
-    <!-- Descrizione breve -->
+    This is the subdomain regarding the operations of *Customer* during *Shopping*; from *Cart* generation, to scan of *Product* or *Merch*, and *Offer* visualization.
 
 - **Authentication**
     
     Generic subdomain. 
 
-    <!-- Descrizione breve -->
+    This is the subdomain regarding the login operations of *Customer* and *Sales assistant*.
 
 - **Customer Information Management**
     
     Supporting subdomain.
     
-    <!-- Descrizione breve -->
+    This is the subdomain regarding the operations of *Customer* to manage the profile and information stored in the system. As creation, validation and update of profile, with visualization of *Past shopping*.
 
 - **Checkout Management**
   
     Supporting subdomain.
 
-    <!-- Descrizione breve -->
+    This is the subdomain regarding the *Checkout* operations of *Customer*, that are applying the offers and completing *Shopping*.
