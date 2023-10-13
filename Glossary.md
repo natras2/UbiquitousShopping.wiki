@@ -111,3 +111,6 @@ The sum of the prices of the *Products* in the *Cart* during a *Shopping* sessio
 
 ### **Applicable offers**
 The available offers that can be applied by a *User* since he verified the necessary conditions (if present)
+
+### **Checkout**
+The operation executed by the *Customer* to end *Shopping*, so change the status of *Cart* from *Open cart* to *Close cart*.
