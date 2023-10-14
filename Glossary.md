@@ -21,7 +21,7 @@ Amount of *Merch* moved inside the *Client container* and added to the *Cart*.
 Synonyms: ***Cart item***, ***Weighted merch***
 
 ### **Digital Label**
-The set of informations referring to a specific merch and its supply chain (e.g. origin, producers, intermediaries, guarantees provided) 
+The set of informations referring to a specific merch and its supply chain (e.g. origin, producers, intermediaries, guarantees provided) with the *Stores* where it is present. 
 
 ### **User registration**
 Enrollment process of the *User* inside the application.
@@ -114,3 +114,9 @@ The available offers that can be applied by a *User* since he verified the neces
 
 ### **Checkout**
 The operation executed by the *Customer* to end *Shopping*, so change the status of *Cart* from *Open cart* to *Close cart*.
+
+### **Registration**
+The operation executed by the *Customer* for creating the profile in the system by the insert of personal information, **that still require** the validation by a *Sales assistant*.
+
+### **ID Validation**
+The operation executed by the *Sales assistant* to confirm the data inserted by the *Customer* in the *Registration*.
