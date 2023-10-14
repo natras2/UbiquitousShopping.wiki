@@ -4,13 +4,26 @@
 
 |||
 |---|---|
-|Description| The process of registration of the Customer to the system, allowing them to manage new carts |
-|Actors| Customer, Sales assistant |
+|Description| The process of registration of informatio about the Customer to the system |
+|Actors| Customer |
 |Associations| |
 |Pre-conditions| |
-|Post-conditions| The Customer is registered to the system |
-|Main scenario| 1.  A screen containing a form requiring first name, last name, home address, the ID document number, e-mail address and a password is shown to the Customer <br>2. The Customer fills in the fields and presses the button to advance <br>3. The system informs the Customer of the next steps and asks for confirmation of the entered email address <br>4. The system sends the Customer's email address an email containing a QR code to be shown within 7 days to the Sales assistant at the nearest _Store_ <br>5. The Sales assistant accesses the "Validate user ID" page <br>6. The Sales assistant scans the QR code <br>7. The Sales assistant enters the Customer's ID number <br>8. The system verifies that the stored and entered ID numbers match and validates the account |
-|Alternative scenarios| A. The email has not been received <br>``4. After 2 minutes of wait, the Customer can resend the email``<br> B. The code is not shown within 7 days<br>``4. The Customer's data are deleted`` <br>C. The ID number doesn't match<br>``9. The Sales assistant can do up to 3 attempts, then the Customer's data are deleted`` |
+|Post-conditions| - The Customer received the QR code for validation |
+|Main scenario| 1.  A screen containing a form requiring first name, last name, home address, the ID document number, e-mail address and a password is shown to the Customer <br>2. The Customer fills in the fields and presses the button to advance <br>3. The system informs the Customer of the next steps and asks for confirmation of the entered email address <br>4. The system sends the Customer's email address an email containing a QR code to be shown within 7 days to the Sales assistant at the nearest _Store_ <br> |
+|Alternative scenarios| A. The email has not been received <br>``4. After 2 minutes of wait, the Customer can resend the email``<br> |
+|||
+
+### CustomerIDValidation
+
+|||
+|---|---|
+|Description| The process of validation of the Customer account by verifying the compliance of the information inserted and the ID Card number |
+|Actors| Sales assistant |
+|Associations| |
+|Pre-conditions| |
+|Post-conditions| The Customer is registered to the system and can proceed with Shopping|
+|Main scenario| 1.  The Customer shows the Validation QR code received by email <br>2. The Sales assistant accesses the "Validate user ID" page <br>3. The Sales assistant scans the QR code <br>4. The Sales assistant enters the Customer's ID number <br>6. The system verifies that the stored and entered ID numbers match and validates the account |
+|Alternative scenarios| A. The code is not shown within 7 days<br>``2. The Sales assistant cannot access to the validation procedure and the Customer's data are deleted`` <br>B. The ID number doesn't match<br>``6. The Sales assistant can do up to 3 attempts, then the Customer's data are deleted`` |
 |||
 
 ### Profile management
