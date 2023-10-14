@@ -22,8 +22,8 @@
 |Associations| Authentication |
 |Pre-conditions| The Customer must be logged in |
 |Post-conditions| |
-|Main scenario| 1. In the application's "Home page", the Customer clicks on the "Account" button <br>2. The Account page is shown<br>3. The Customer changes its personal information through the text fields on the page |
-|Alternative scenarios| |
+|Main scenario| 1. In the application's "Home page", the Customer clicks on the "Account" button <br>2. The Customer clicks on the button "Edit" near to the information to modify <br>3. The systems sends a mail to the Customer with the link to modify the information <br>4. The Customer press on the link and access to a web page for modifying the information <br>5. The Customer insert the information to modify and the new one. <br>6. The Customer press the button to confirm the data inserted and the system verify the compliance with the one stored in the system <br>7. The system sends a mail to the Customer to confirm the change of information |
+|Alternative scenarios| A. The mail with the link has not been received <br>``4. After 2 minutes of wait, the Customer can press again the button and resend the email``<br>B. The link is not used in 30 minutes<br>``4. The operation of updating is stopped and the link is no more valid``<br>C. The information inserted by the Customer doesn't match with the ones stored in the system <br>``7. A warning is shown to the Customer and he can insert again up to 3 attempts, then the operation for updating is stopped and the link is no more valid``<br>D. The confirmation email has not been received <br>``8. The operation of updating is stopped and it must be re-started``<br> |
 |||
 
 ### Purchase history browsing
