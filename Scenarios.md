@@ -26,7 +26,7 @@
 |Alternative scenarios| A. The code is not shown within 7 days<br>``2. The Sales assistant cannot access to the validation procedure and the Customer's data are deleted`` <br>B. The ID number doesn't match<br>``6. The Sales assistant can do up to 3 attempts, then the Customer's data are deleted`` |
 |||
 
-### Profile management
+### ProfileManagement
 
 |||
 |---|---|
@@ -69,7 +69,7 @@
 
 ## Subdomain: _Shopping Management_
 
-### Cart generation
+### CartGeneration
 
 |||
 |---|---|
@@ -82,7 +82,7 @@
 |Alternative scenarios| A. The Customer wants to use NFC tag scanning<br>``3. The Customer selects NFC scan`` |
 |||
 
-### Merch scan
+### MerchScan
 
 |||
 |---|---|
@@ -95,7 +95,7 @@
 |Alternative scenarios| A. The Customer has not an _Open cart_ <br> ``1. The Customer clicks on the button to explore the Digital Label of a Merch on the "Home page"``<br>``5. The Customer press the button to generate a Cart and start the Extraction.``<br>B. The Customer uses NFC as addition method, the NFC reader has been enabled. <br>``2. The Customer leans their phone on the NFC tag near to the Dispenser``|
 |||
 
-### Product addition
+### ProductAddition
 
 |||
 |---|---|
@@ -144,7 +144,7 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 
 N.B. Qui ho deciso di escludere lo use case della offer application perchè mi è sembrato essere solo uno step del checkout piuttosto che una casisitica a sé stante
 
-### Checkout and payment
+### Checkout
 
 |||
 |---|---|
