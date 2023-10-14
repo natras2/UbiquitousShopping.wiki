@@ -120,3 +120,6 @@ The operation executed by the *Customer* for creating the profile in the system 
 
 ### **ID Validation**
 The operation executed by the *Sales assistant* to confirm the data inserted by the *Customer* in the *Registration*.
+
+### **Validation QR code**
+The code used by the *Sales assistant* to validate the *Registration* of the *Customer*.
