@@ -20,7 +20,7 @@
 |Description| The process of validation of the Customer account by verifying the compliance of the information inserted and the ID Card number |
 |Actors| Sales assistant |
 |Associations| |
-|Pre-conditions| |
+|Pre-conditions| - The Customer must be done the registration |
 |Post-conditions| - The Customer is registered to the system and can proceed with Shopping|
 |Main scenario| 1.  The Customer shows the Validation QR code received by email <br>2. The Sales assistant accesses the "Validate user ID" page <br>3. The Sales assistant scans the QR code <br>4. The Sales assistant enters the Customer's ID number <br>6. The system verifies that the stored and entered ID numbers match and validates the account |
 |Alternative scenarios| A. The code is not shown within 7 days<br>``2. The Sales assistant cannot access to the validation procedure and the Customer's data are deleted`` <br>B. The ID number doesn't match<br>``6. The Sales assistant can do up to 3 attempts, then the Customer's data are deleted`` |
