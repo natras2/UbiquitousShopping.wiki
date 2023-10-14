@@ -13,17 +13,17 @@
 |Alternative scenarios| A. The email has not been received <br>``4. After 2 minutes of wait, the Customer can resend the email``<br> B. The code is not shown within 7 days<br>``4. The Customer's data are deleted`` <br>C. The ID number doesn't match<br>``9. The Sales assistant can do up to 3 attempts, then the Customer's data are deleted`` |
 |||
 
-### Authentication
+### Profile management
 
 |||
 |---|---|
-|Description| The process by which a Customer or a Sales assistant confirms their identity to the Portal and is authorized to perform operations on the system |
-|Actors| Customer, Sales assistant |
-|Associations| Purchase history browsing, Merch scan, Profile management, Cart management, Cart generation, Product addition, Checkout & payment, Dispenser provision |
-|Pre-conditions| The Customer or the Sales assistant must have been registered to the system |
-|Post-conditions| The Customer or the Sales assistant is logged in |
-|Main scenario| 1. The application shows the login screen for the Customer or Sales assistant <br>2. The Customer or Sales assistant enters their e-mail address and password <br>3. The Customer or Sales assistant presses the button to log in <br>4. The system verifies the credentials and they are found to be correct <br>5. The Customer or Sales assistant is shown an "Home page" that allows them to perform the operations within their competence. |
-|Alternative scenarios| A. The credentials are invalid <br>``4. A warning is shown to the Customer or Sales assistant`` <br>B. The Customer is not registered <br>``4. An informational alert is shown and the Customer is redirected to the signup page`` |
+|Description| The process through which the Customer can update their personal information and preferences |
+|Actors| Customer |
+|Associations| Authentication |
+|Pre-conditions| The Customer must be logged in |
+|Post-conditions| |
+|Main scenario| 1. In the application's "Home page", the Customer clicks on the "Account" button <br>2. The Account page is shown<br>3. The Customer changes its personal information through the text fields on the page |
+|Alternative scenarios| |
 |||
 
 ### Purchase history browsing
@@ -39,6 +39,23 @@
 |Alternative scenarios| A. The Customer has never made any purchase at a _Store_:<br>``2. The "Past page" will be shown with an error message`` |
 |||
 
+## Subdomain: _Customer Information Management_
+
+### Authentication
+
+|||
+|---|---|
+|Description| The process by which a Customer or a Sales assistant confirms their identity to the Portal and is authorized to perform operations on the system |
+|Actors| Customer, Sales assistant |
+|Associations| Purchase history browsing, Merch scan, Profile management, Cart management, Cart generation, Product addition, Checkout & payment, Dispenser provision |
+|Pre-conditions| The Customer or the Sales assistant must have been registered to the system |
+|Post-conditions| The Customer or the Sales assistant is logged in |
+|Main scenario| 1. The application shows the login screen for the Customer or Sales assistant <br>2. The Customer or Sales assistant enters their e-mail address and password <br>3. The Customer or Sales assistant presses the button to log in <br>4. The system verifies the credentials and they are found to be correct <br>5. The Customer or Sales assistant is shown an "Home page" that allows them to perform the operations within their competence. |
+|Alternative scenarios| A. The credentials are invalid <br>``4. A warning is shown to the Customer or Sales assistant`` <br>B. The Customer is not registered <br>``4. An informational alert is shown and the Customer is redirected to the signup page`` |
+|||
+
+## Subdomain: _Shopping Management_
+
 ### Merch scan
 
 |||
@@ -52,17 +69,17 @@
 |Alternative scenarios| A. The Customer has not an _Open cart_ <br> ``1. The Customer clicks on the button to explore the Digital Label of a Merch on the "Home page"``<br>``5. The Customer press the button to generate a Cart and start the Extraction.``<br>B. The Customer uses NFC as addition method, the NFC reader has been enabled. <br>``2. The Customer leans their phone on the NFC tag near to the Dispenser``|
 |||
 
-### Profile management
+### Cart generation
 
 |||
 |---|---|
-|Description| The process through which the Customer can update their personal information and preferences |
+|Description| The process by which the Customer generates a new _Cart_ |
 |Actors| Customer |
 |Associations| Authentication |
 |Pre-conditions| The Customer must be logged in |
-|Post-conditions| |
-|Main scenario| 1. In the application's "Home page", the Customer clicks on the "Account" button <br>2. The Account page is shown<br>3. The Customer changes its personal information through the text fields on the page |
-|Alternative scenarios| |
+|Post-conditions| - An _Open cart_ is generated<br> - A _Shopping_ session gets started  |
+|Main scenario| 1. In the application's "Home page", the Customer clicks on the "New cart" button<br>2. It is asked the user which method they're going to use to scan the _Merch tags_<br>3. The Customer selects QR code<br>4. The cart management view is shown |
+|Alternative scenarios| A. The Customer wants to use NFC tag scanning<br>``3. The Customer selects NFC scan`` |
 |||
 
 ### Cart management
@@ -76,19 +93,6 @@
 |Post-conditions| |
 |Main scenario| 1. The Customer performs Product addition to the cart through the plus "+" button<br>2. The Customer scrolls over added product, access _Products_' _Digital Label_, check for _Product weight_ and prices, explore _Applicable offers_ and check the current _Total price_<br>3. The Customer performs Checkout & payment through the "End of shopping" button |
 |Alternative scenarios| |
-|||
-
-### Cart generation
-
-|||
-|---|---|
-|Description| The process by which the Customer generates a new _Cart_ |
-|Actors| Customer |
-|Associations| Authentication |
-|Pre-conditions| The Customer must be logged in |
-|Post-conditions| - An _Open cart_ is generated<br> - A _Shopping_ session gets started  |
-|Main scenario| 1. In the application's "Home page", the Customer clicks on the "New cart" button<br>2. It is asked the user which method they're going to use to scan the _Merch tags_<br>3. The Customer selects QR code<br>4. The cart management view is shown |
-|Alternative scenarios| A. The Customer wants to use NFC tag scanning<br>``3. The Customer selects NFC scan`` |
 |||
 
 Note: once the new Open cart gets generated, it asks the user which method of product addition they want to use (QR code or NFC). It will change the plus "+" button to make it adhere to the preference of the user. The addition method can be easily changed by holding pressed the plus "+" button.
@@ -109,6 +113,8 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 
 Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the _Extraction_ is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
 
+## Subdomain: _Checkout_
+
 ### Checkout and payment
 
 |||
@@ -121,6 +127,8 @@ Note: It is the backend server that stores and manages the data referring the ca
 |Main scenario| 1. The Customer clicks on the "End-of-shopping" button <br>2. The system calculates and apply discounts and offers<br>3. A review of the _Cart_ (_Product_ + prices) is shown for confirmation <br>4. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>5. An _End-of-shopping QR code_ gets generated and shown <br>6. The Customer shows the _End-of-shopping QR code_ to the Sales assistant <br>7. The Sales assistant scans the _End-of-shopping QR code_ <br>8. The Sales assistant enables the Customer for payment <br>9. The Customer pays for the _Products_ in the _Cart_ |
 |Alternative scenarios| A. The _Cart_ is empty<br>``2. The cart gets nulled and the Customer gets redirected to the user application "Home Page"``<br>B. The _Cart_ doesn't get confirmed by the Customer<br>``3. The Customer gets redirected to the cart management view`` |
 |||
+
+## Subdomain: _Store Management_
 
 ### Dispenser provision
 
