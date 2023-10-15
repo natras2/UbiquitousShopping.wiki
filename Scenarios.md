@@ -113,7 +113,7 @@ Note: once the new Open cart gets generated, it asks the user which method of pr
 
 Note: It is the backend server that stores and manages the data referring the carts and the product addition, starting from the first connection to the weight sensor, to the calculation of the product price. In fact, the sensors are not connected with the user application, but only and exclusively with the central system. The moment the user uses the product tag to connect, the system reads the current weight of the sensor. As soon as the _Extraction_ is finished, the value of the weight sensor is read again, which will be saved by the system and used to calculate the difference with the initial weight, multiplying it by the weight per gram: this will return the price that will be pushed to the customer.
 
-### OfferVisualization
+### OffersVisualization
 
 |||
 |---|---|
@@ -127,9 +127,7 @@ Note: It is the backend server that stores and manages the data referring the ca
 |||
 
 
-## Subdomain: _Checkout_
-
-N.B. Qui ho deciso di escludere lo use case della offer application perchè mi è sembrato essere solo uno step del checkout piuttosto che una casisitica a sé stante
+## Subdomain: _Checkout Management_
 
 ### Checkout
 
@@ -140,7 +138,7 @@ N.B. Qui ho deciso di escludere lo use case della offer application perchè mi �
 |Associations| |
 |Pre-conditions| - The Customer must be logged in<br>- The Customer must have created an _Open cart_ |
 |Post-conditions| - The Customer has payed for their _Products_<br>- The status of the _Cart_ changes from _Open cart_ to _Closed cart_ |
-|Main scenario| 1. The Customer clicks on the "End-of-shopping" button <br>2. The system calculates and apply discounts and offers<br>3. A review of the _Cart_ (_Product_ + prices) is shown for confirmation <br>4. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>5. An _End-of-shopping QR code_ gets generated and shown <br>6. The Customer shows the _End-of-shopping QR code_ to the Sales assistant <br>7. The Sales assistant scans the _End-of-shopping QR code_ <br>8. The Sales assistant enables the Customer for payment <br>9. The Customer pays for the _Products_ in the _Cart_ |
+|Main scenario| 1. The Customer clicks on the "End-of-shopping" button <br>2. The system calculates and apply discounts and offers<br>3. A review of the _Cart_ (_Product_ + prices) is shown for confirmation <br>4. The _Cart_ gets confirmed and its status changes from _Open cart_ to _Closed cart_ <br>5. The Customer selects the offer of interest from a list of applicable offers <br>6. An _End-of-shopping QR code_ gets generated and shown <br>7. The Customer shows the _End-of-shopping QR code_ to the Sales assistant <br>8. The Sales assistant scans the _End-of-shopping QR code_ <br>9. The Sales assistant enables the Customer for payment <br>10. The Customer pays for the _Products_ in the _Cart_ |
 |Alternative scenarios| A. The _Cart_ is empty<br>``2. The cart gets nulled and the Customer gets redirected to the user application "Home Page"``<br>B. The _Cart_ doesn't get confirmed by the Customer<br>``3. The Customer gets redirected to the cart management view`` |
 |||
 
