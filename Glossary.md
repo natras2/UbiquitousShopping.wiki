@@ -86,9 +86,6 @@ The weight sensor used to measure the difference between the initial weight of t
 ### **Merch weight**
 The weight of the *Merch*.
 
-### **Product weight**
-The weight of the *Product*.
-
 ### **Product tag**
 The QR code or NFC tag that is scanned by *User* to start the extraction.
 
