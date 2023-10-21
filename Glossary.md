@@ -32,7 +32,7 @@ Synonyms: ***User sign up***
 Purchase session of the *User* on the application.
 
 ### **Product weight**
-The weight of the *Product* extracted.
+The weight of the *Product* extracted. It is given by the difference between initial and final *Merch weights*
 
 ### **Client container**
 Container used by the the *User* to stock the *Product*.
