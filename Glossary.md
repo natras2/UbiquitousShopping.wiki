@@ -13,7 +13,7 @@ Synonyms: ***Cashier***, ***Operator***
 ### **Merch**
 Good stocked inside the *Merch container* that can be bought by the *User*.
 
-For each merch we could store a *Price per gram* and a *Merch weight threshold*, that, once trailed, the system send an alert to the *Sales assistants* for provisioning.
+For each merch we could store a *Price per gram* and a *Merch weight threshold*, that, once trailed, pulls the system to send an alert to the *Sales assistants* for provisioning.
 
 ### **Product**
 Amount of *Merch* moved inside the *Client container* and added to the *Cart*.
