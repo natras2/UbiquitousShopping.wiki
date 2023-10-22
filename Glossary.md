@@ -106,8 +106,10 @@ The weight threshold of a *Merch* in a *Dispencer*, under which value the *Sales
 ### **Total price**
 The sum of the prices of the *Products* in the *Cart* during a *Shopping* session
 
-### **Applicable offers**
+### **Promotional offers**
 The available offers that can be applied by a *User* since he verified the necessary conditions (if present)
+
+Synonyms: ***Offers***, ***Available offers***
 
 ### **Checkout**
 The operation executed by the *Customer* to end *Shopping*, so change the status of *Cart* from *Open cart* to *Close cart*.
