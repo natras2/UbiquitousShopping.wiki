@@ -92,7 +92,7 @@ The QR code or NFC tag that is scanned by *User* to start the extraction.
 ### **Past shopping**
 *Carts* of the previous *Shopping* sessions.
 
-Synonyms: ***Past purchases***
+Synonyms: ***Past purchases***, ***Cart history***
 
 ### **Product addition method**
 The way used by the *Client* to scan the *Product tag*.
