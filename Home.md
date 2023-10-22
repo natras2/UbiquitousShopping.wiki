@@ -2,7 +2,7 @@ This is the documentation of our SE project for the course of SE @DTM - Universi
 
 Read the documentation below.
 
-### [Abstract](Abstract)
+## [Abstract](Abstract)
 
 ## Software requirements and ubiquitous language definition
 
@@ -22,6 +22,11 @@ Read the documentation below.
 
 A backend server manages the application entirely. In fact, keeping the application on system is useful in case of user application crash, as if the operator can access all _Open carts_ in the store, then, assuming a window of time for recovery, the cart can be restored.
 Moreover, it becomes necessary to manage and analyse user cart data (e.g., inference of clients' shopping preferences).
+
+* [Software components](Software-components)
+* [Deployment architecture](Deployment-architecture)
+
+### Microservices 
 
 * [Microservices board](Microservices-board)
 * [Microservices description](Microservices-description)
