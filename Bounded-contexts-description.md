@@ -40,7 +40,7 @@ It provides functionalities to:
 - Notify the Sales assistant of an empty Dispenser
 - Refill an empty Dispenser
 
-**6. Cart History context
+### 6. Cart History context
 This bounded context - together with the Account management context - concerns the Customer Information Management subdomain. It addresses precisely the Use Case related to the access of Past purchases sessions.
 
 In fact, it provides functionalities to:
