@@ -120,3 +120,8 @@ The operation executed by the *Sales assistant* to confirm the data inserted by 
 
 ### **Validation QR code**
 The code used by the *Sales assistant* to validate the *Registration* of the *Customer*.
+
+### **Cart owner**
+The *Customer* whose a Cart is associated to.
+
+It also identifies the rights of a *Sales assistant* to operate on behalf of a *Costumer* that requires assistance during the *Shopping* session
