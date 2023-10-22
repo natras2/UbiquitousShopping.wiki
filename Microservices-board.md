@@ -1,0 +1,1 @@
+![Microservices Board](https://github.com/natras2/UbiquitousShopping/blob/main/documentation/3.SoftwareArchitecture/MicroservicesBoard.png)
