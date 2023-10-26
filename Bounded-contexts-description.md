@@ -22,7 +22,7 @@ This bounded context concerns the Checkout Management subdomain.
 It provides functionalities to:
 - List a recap of the Products within a Cart
 - Apply Promotional offers to the Cart
-- (by Paolo) Procceding with payment and turn an Open Cart into a Close Cart
+- Close an Open cart
 
 ### 4. Account management context
 This bounded context - together with the Cart History context - concerns the Customer Information Management subdomain. It addresses precisely the Use Cases related to the management of the Customer account and credentials.
