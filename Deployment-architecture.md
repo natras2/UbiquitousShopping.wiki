@@ -3,23 +3,57 @@ This repository contains all the elements compounding the solution for the proje
 As described in the [Software components](Software-components) page, there are 6 microservices that works as backend web-server, 2 client applications and an embedded system component. The code of the repository is organized accordingly.
 
 ## Repository structure
+The structure of the code in the `main` branch is described hereafter.
 
-The `main` branch is structured as follows:
-### Folder /documentation
+### Folder `/documentation`
 
-### Folder /server
-### Folder /client-apps
+This subfolder contains images, codes and any other media file in support to the documentation deployed to GitHub Wiki.
+
+### Folder `/server`
+
+This subfolder contains the implementing source code for the backend microservices and API endpoints involved by our project.
+
+Specifically, the application is divided in 6 subfolders, one for each microservice (in brackets) we've identified:
+
+- `/auth` (Authentication service)
+- `/shopping` (Shopping service)
+- `/account` (Account management service)
+- `/checkout` (Checkout service)
+- `/store` (Store management service)
+
+This division is meant at confining as much as possible the scope of interoperating functions within the same microservice.
+### Folder `/client-apps`
+This subfolder contains the implementing source code for the Client application involved by our project. 
 
 ## Development
+
+The client application has been developed as a Progressive Web App and it has been written in React. 
+
+The backend web-server is written in Node.js, and uses the Express.js framework. 
 
 
 ## Deployment
 
-The 
+The deployment of the client apps involves the shared access to a single application for both Customers and Sales assistants: in a Production environment may be worth of consideration a separate deployment for the two application, to ensure data encapsulation. It is delivered using GH Pages, through a dedicated branch that contains the code of the application, build for deployment.
 
-The deployment techniques for the components differ beetween Client application(s) and  has been handled as follows:
+The process of deployment to GH Pages is triggered running:
 
-CI/CD (Continuous Integration/Continuous Delivery)
+```
+npm run deploy
+```
+which excecutes the following commands:
+```
+npm run build
+gh-pages -d build
+```
 
+The web server is delivered to Google Cloud through a CI/CD (Continuous Integration/Continuous Delivery) mechanism, triggered by GH Actions any time an edit to the source code is pushed to this subfolder. The source code is build to deployment, deployed as an Artifact to Google Cloud Artifact Registry and then runned by Google Cloud Run.
 
 ## Future releases
+The solution will be presented and discussed supported by a demo. This demo is meant to grow and include additional feature according to the following schedule:
+
+| Version | Name | Features | Time span |
+| --- | --- | --- | --- |
+| v0.0 | Demo | Client apps UI; Authentication, basic Account management and Shopping functionalities | - |
+| v1.0 | MVP | Improvement of Client apps UI; Additional functionalities for Account management and Shopping, implementation of Checkout service | 2/3 months|
+| v1.5 | Alpha | Improvement of Client apps UI; Implementation of the Cart History service | 30 days |
