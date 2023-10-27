@@ -40,9 +40,7 @@ In detail, the microservices are:
   #### API
   - /checkout/endshopping/:idcart [GET]
   - /checkout/endshopping/:idcart/validate [POST]
-  - /checkout/offers/apply
-  
-  (re-think about them...)
+  - /checkout/offers/apply [POST]
 
 
 - ### Account management service
@@ -82,8 +80,41 @@ In detail, the microservices are:
 ## 2. Front-end applications
 
 - ### Customer application
+  
+  Application for executing all the Customer's operations:
+
+  - Create a new account
+  - Modify the data inside
+  - Logging in with credentials
+  - Creating a new Cart
+  - Add new Product in the Cart
+  - Scan a Merch and visualize the Digital label
+  - Visualize and apply offers
+  - Proceed with Checkout operations
+  - Visualize Past purchases
+
 - ### Sales assistant application
+
+  Application for executing all the Sales assistant's operations:
+
+  - Logging in with credentials
+  - Validate a Customer account
+  - Manage the Dispeser refill
+  - Access to the Open carts in a Store and manage as the owner (to support  Customer in their activities)
+
+  (it may be useful to extend them by adding some o possibility of the Customer: scanning Merch, visualize and apply offers to Customer's Cart, ...)
 
 ## 3. Embedded system components
 
 - ### Dispenser's weight sensor agent
+  Software components in charge of managing the weight changing of Dispenser. In detail, it sends the weight measured to the system in the following conditions:
+  
+  - when the Customer start the Extraction
+  - when the Customer ends the Exctraction
+  - when the Sales assistant ends the Dispenser refill
+  
+  The system save the weight measured in those cases but it is measured the weight before and after the extraction to gurantee a fair treatment for each Customer.
+
+  To manage all the extraction out of any Shopping session, it is expected to :
+  - measure the differences between the last weight measured and the new one
+  - have a notification system whenever the weight change without having the Reserved Container.
