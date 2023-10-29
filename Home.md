@@ -24,5 +24,6 @@ A backend server manages the application entirely. In fact, keeping the applicat
 Moreover, it becomes necessary to manage and analyse user cart data (e.g., inference of clients' shopping preferences).
 
 * [Microservices board](Microservices-board)
+* [Entity-Relationship diagram](ER-diagram)
 * [Software components](Software-components)
 * [Deployment architecture](Deployment-architecture)
