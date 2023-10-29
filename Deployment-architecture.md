@@ -11,9 +11,9 @@ This subfolder contains images, codes and any other media file in support to the
 
 ### Folder `/server`
 
-This subfolder contains the implementing source code for the backend microservices and API endpoints involved by our project.
+This subfolder contains the implementing source code for the backend microservices and API endpoints involved in our project.
 
-Specifically, the application is divided in 6 subfolders, one for each microservice (in brackets) we've identified:
+Specifically, the application is divided in 8 subfolders, one for the database configuration file, one for the model files and six for the microservice (in brackets) we've identified:
 
 - `/auth` (Authentication service)
 - `/shopping` (Shopping service)
@@ -22,15 +22,15 @@ Specifically, the application is divided in 6 subfolders, one for each microserv
 - `/store` (Store management service)
 
 This division is meant at confining as much as possible the scope of interoperating functions within the same microservice.
+
 ### Folder `/client-apps`
-This subfolder contains the implementing source code for the Client application involved by our project. 
+This subfolder contains the implementing source code for the client applications involved in our project. 
 
 ## Development
 
-The client application has been developed as a Progressive Web App and it has been written in React. 
+The client applications have been developed as a Progressive Web App and they have been coded in React. 
 
-The backend web-server is written in Node.js, and uses the Express.js framework. 
-
+The backend web-server is written in Node.js, and uses the Express.js framework. This project relies on the [Sequelize](https://github.com/sequelize/sequelize) library to ease the interactions with the MySql database.
 
 ## Deployment
 
@@ -48,6 +48,8 @@ gh-pages -d build
 ```
 
 The web server is delivered to Google Cloud through a CI/CD (Continuous Integration/Continuous Delivery) mechanism, triggered by GH Actions any time an edit to the source code is pushed to this subfolder. The source code is build to deployment, deployed as an Artifact to Google Cloud Artifact Registry and then runned by Google Cloud Run.
+
+The database is hosted on Google Cloud as a PaaS instance of Cloud SQL.
 
 ## Future releases
 The solution will be presented and discussed supported by a demo. This demo is meant to grow and include additional feature according to the following schedule:
