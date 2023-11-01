@@ -6,6 +6,7 @@ This bounded context concerns the Authentication subdomain.
 It provides functionalities to:
 - Log in Customers and Sales assistants to the application
 - Authenticate API requests
+- Create a new account
 
 ### 2. Shopping context
 This bounded context concerns the Shopping Management subdomain.
@@ -28,7 +29,6 @@ It provides functionalities to:
 This bounded context - together with the Cart History context - concerns the Customer Information Management subdomain. It addresses precisely the Use Cases related to the management of the Customer account and credentials.
 
 In fact, it provides functionalities to:
-- Create a new account
 - Validate the Customer's ID document
 - Manage Customers credential and personal data
 
