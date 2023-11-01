@@ -23,11 +23,12 @@ In detail, the microservices are:
   It is the microservice in charge of managing the procedures of shopping: from creating a new Cart, scanning Merch and visualizing the Digital label, adding a Product inside the Cart and visualize the offers available.
 
    #### API
+   - /shopping/dispenser/:iddispenser/scan [GET]
+   - /shopping/dispenser/:iddispenser/lock [PUT]
    - /shopping/cart/:idcart [GET]
    - /shopping/cart/create [POST]
    - /shopping/cart/:idcart/add [PUT]
    - /shopping/offers [GET]
-   - /shopping/scan/:iddispenser [GET]
 
 
 
