@@ -24,10 +24,10 @@ In detail, the microservices are:
 
    #### API
    - /shopping/cart/:idcart [GET]
-   - /shopping/cart/new [POST]
-   - /shopping/cart/:idcart/add [POST]
+   - /shopping/cart/create [POST]
+   - /shopping/cart/:idcart/add [PUT]
    - /shopping/offers [GET]
-   - /shopping/scan/:idmerch [GET]
+   - /shopping/scan/:iddispenser [GET]
 
 
 
@@ -63,7 +63,7 @@ In detail, the microservices are:
   #### API
   - /store/:idstore/refill-dispenser/:iddispenser [PUT]
   - /store/:idstore/carts [GET]
-  - /store/:idstore/carts/pick/:idcart [GET]
+  - /store/:idstore/carts/:idcart [GET]
 
 
 - ### Cart History service
