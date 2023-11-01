@@ -13,7 +13,7 @@ In detail, the microservices are:
 
   #### API
   - /auth/login [POST]
-  - /auth/login/validate [GET]
+  - /auth/signup [POST]
 
  
 - ### Shopping service
@@ -50,7 +50,6 @@ In detail, the microservices are:
   It is the microservice in charge of creating, validating and managing the Customer's account.
 
   #### API
-  - /account/create [POST]
   - /account/edit [PUT]
   - /account/ID/validate [POST]
 
