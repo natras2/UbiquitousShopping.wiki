@@ -56,6 +56,6 @@ The solution will be presented and discussed supported by a demo. This demo is m
 
 | Version | Name | Features | Time span |
 | --- | --- | --- | --- |
-| v0.0 | Demo | Client apps UI; Authentication, basic Account management and Shopping functionalities | - |
-| v1.0 | MVP | Improvement of Client apps UI; Additional functionalities for Account management and Shopping, implementation of Checkout service | 2/3 months|
+| v0.0 | Demo | Client apps UI; Authentication, basic Account and Store management functionalities, Shopping APIs | - |
+| v1.0 | MVP | Improvement of Client apps UI; Additional functionalities for Account and Store management, implementation of Checkout service | 2/3 months|
 | v1.5 | Alpha | Improvement of Client apps UI; Implementation of the Cart History service | 30 days |
