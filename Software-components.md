@@ -12,8 +12,8 @@ In detail, the microservices are:
   It is the microservice in charge of execute the login procedure and validate the token for authorizing the operations with other microservices. 
 
   #### API
-  - /auth/login [POST]
-  - /auth/signup [POST]
+  - [POST] **/auth/login**
+  - [POST] **/auth/signup** 
 
  
 - ### Shopping service
@@ -23,12 +23,12 @@ In detail, the microservices are:
   It is the microservice in charge of managing the procedures of shopping: from creating a new Cart, scanning Merch and visualizing the Digital label, adding a Product inside the Cart and visualize the offers available.
 
    #### API
-   - /shopping/dispenser/:iddispenser/scan [GET]
-   - /shopping/dispenser/:iddispenser/lock [PUT]
-   - /shopping/cart/:idcart [GET]
-   - /shopping/cart/create [POST]
-   - /shopping/cart/:idcart/add [PUT]
-   - /shopping/offers [GET]
+   - [GET]  **/shopping/dispenser/:iddispenser/scan**
+   - [PUT]  **/shopping/dispenser/:iddispenser/lock**
+   - [POST] **/shopping/cart/create**
+   - [GET]  **/shopping/cart/:idcart**
+   - [PUT]  **/shopping/cart/:idcart/add**
+   - [GET]  /shopping/offers
 
 
 
@@ -39,9 +39,10 @@ In detail, the microservices are:
   It is the microservice in charge of managing the Checkout procedures and apply the Offers to the Cart.
 
   #### API
-  - /checkout/endshopping/:idcart [GET]
-  - /checkout/endshopping/:idcart/validate [POST]
-  - /checkout/offers/apply [POST]
+  - [PUT] **/checkout/close/:idcart**
+  - [GET] /checkout/close/:idcart/review
+  - [PUT] /checkout/close/:idcart/validate
+  - [PUT] /checkout/offers/apply
 
 
 - ### Account management service
@@ -51,8 +52,9 @@ In detail, the microservices are:
   It is the microservice in charge of creating, validating and managing the Customer's account.
 
   #### API
-  - /account/edit [PUT]
-  - /account/ID/validate [POST]
+  - [GET] **/account**
+  - [PUT] /account/edit
+  - [PUT] /account/ID/validate
 
 - ### Store management service
 
@@ -61,9 +63,11 @@ In detail, the microservices are:
   It is the microservice in charge of managing the refill operations of Dispensers and supporting the Customers in their Shopping.
 
   #### API
-  - /store/:idstore/refill-dispenser/:iddispenser [PUT]
-  - /store/:idstore/carts [GET]
-  - /store/:idstore/carts/:idcart [GET]
+  - [GET] **/store/:idstore/dispenser**
+  - [GET] **/store/:idstore/dispenser/:iddispenser**
+  - [PUT] **/store/:idstore/dispenser/:iddispenser/refill**
+  - [GET] /store/:idstore/carts
+  - [GET] /store/:idstore/carts/:idcart
 
 
 - ### Cart History service
@@ -73,9 +77,9 @@ In detail, the microservices are:
   It is the microservice in charge of accessing to Past purchases and the Products inside them.
 
   #### API
-  - /history [GET]
-  - /history/:idcart [GET]
-  - /history/:idcart/:idproduct [GET]
+  - [GET] /history
+  - [GET] /history/:idcart
+  - [GET] /history/:idcart/:idproduct
 
 ## 2. Front-end applications
 
